@@ -1,0 +1,6 @@
+name: astrbot_plugin_cmd_bridge
+display_name: 指令转发桥接器
+author: "夕小柠 & 陆渊"
+desc: 指令转发桥接器：允许 LLM 自主执行系统或插件指令，支持管理员与白名单。
+version: 1.1.0
+repo: "https://github.com/hex530/astrbot_plugin_cmd_bridge"
